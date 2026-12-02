@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css?family=Comfortaa:700|Open+Sans:400,700');
+@import url('https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css');
+
+body {
+  background: #927057;
+  color: #ffffff;
+  padding: 20px;
+  font-family: 'Open Sans', sans-serif;
+}
+
+div.image-container {
+  text-align: center;
+  margin-top: 50px;
+}
+
+img {
+  border: 5px solid #d5c395;
+  height: 123px;
+}
+
+main {
+  width: 470px;
+  margin: 50px auto 20px;
+  padding: 50px 60px 70px 60px;
+  background: #d5c395;
+  position: relative;
+}
+
+main:before {
+  content: "";
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 30px solid transparent;
+  border-right: 30px solid transparent;
+  border-bottom: 30px solid #d5c395;
+}
+
+h1 {
+  font-family: 'Comfortaa', cursive;
+  font-size: 1.8em;
+  margin-bottom: 25px;
+}
+
+form div {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+/* Styles the Font Awesome icons inside the input wrappers */
+form div i {
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.3em;
+  color: #927057;
+}
+
+
+input[type="text"],
+input[type="password"] {
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  background-color: #efe1c4;
+  background-repeat: no-repeat;
+  background-position: 15px center; 
+  background-size: 20px 20px;       
+  padding: 12px 15px 12px 55px;     
+  width: 100%;
+  margin-bottom: 25px;              
+  font-size: 1.1em;
+  color: #927057;
+  border-radius: 5px;
+}
+
+input[type="text"] {
+  background-image: url('images/user.png');
+}
+
+input[type="password"] {
+  background-image: url('images/pass.png');
+}
+
+input[type="submit"] {
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  background: #927057;
+  padding: 12px;
+  width: 100%;
+  font-size: 1.3em;
+  font-weight: 700;
+  font-family: 'Open Sans', sans-serif;
+  color: #d5c395;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+footer {
+  font-size: 0.9em;
+  color: #EFE1C4;
+  text-align: center;
+}
